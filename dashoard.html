@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Taskflow - Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <h1 class="logo">TASKFLOW</h1>
+
+            <nav class="navigation">
+
+                <button class="nav-item active" data-view="all">
+                    <span>⌂</span> All Tasks
+                </button>
+
+                <button class="nav-item" data-view="today">
+                    <span>▣</span> Today
+                </button>
+
+                <button class="nav-item" data-view="completed">
+                    <span>✓</span> Completed
+                </button>
+
+                <button class="nav-item" data-view="settings">
+                    <span>⚙</span> Settings
+                </button>
+
+            </nav>
+
+            <button class="logout-btn" onclick="logout()">
+                <span>⇥</span> Logout
+            </button>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOP BAR -->
+            <header class="topbar">
+
+                <div class="welcome-user">
+                    Hello, User!
+                </div>
+
+            </header>
+
+
+            <!-- TASK SECTION -->
+            <section class="task-section" id="taskSection">
+
+                <h2>What's on<br>your mind?</h2>
+
+                <p class="subtitle">
+                    Add a new task to get started.
+                </p>
+
+
+                <!-- TASK INPUT -->
+                <form class="task-form" id="taskForm">
+
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="Enter your task..."
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit">
+                        ADD TASK
+                    </button>
+
+                </form>
+
+
+                <!-- TASK LIST HEADER -->
+                <div class="list-heading">
+
+                    <h3 id="listTitle">Your Tasks</h3>
+
+                    <span id="taskCount">0 tasks</span>
+
+                </div>
+
+
+                <!-- TASK LIST -->
+                <div class="task-list" id="taskList">
+
+                    <!-- Tasks will appear here -->
+
+                </div>
+
+                <div class="empty-message" id="emptyMessage">
+                    No tasks yet. Add your first task!
+                </div>
+
+            </section>
+
+
+            <!-- SETTINGS SECTION -->
+            <section class="settings-section" id="settingsSection">
+
+                <h2>Settings</h2>
+
+                <p class="subtitle">
+                    Manage your Taskflow preferences.
+                </p>
+
+                <div class="settings-card">
+                    <h3>Task management</h3>
+                    <p>Remove all completed tasks from your list.</p>
+
+                    <button class="clear-btn" id="clearCompleted">
+                        CLEAR COMPLETED TASKS
+                    </button>
+                </div>
+
+                <div class="settings-card">
+                    <h3>About Taskflow</h3>
+                    <p>Your personal space to organize your tasks and stay productive.</p>
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="dashboard-footer">
+                Stay organized. Stay productive.
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <script src="dashboard.js"></script>
+
+</body>
+</html>
